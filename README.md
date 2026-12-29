@@ -1,13 +1,27 @@
+<img src="assets/banner.svg" alt="Documents turned into vectors, searched, and used for an answer" width="100%">
+
 # RAG with LangChain, OpenAI and Chroma
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Chroma](https://img.shields.io/badge/Chroma-E0662F?style=flat-square)
+![uv](https://img.shields.io/badge/uv-5B2A86?style=flat-square&logo=uv&logoColor=white)
 
 Four notebooks that build Retrieval-Augmented Generation (RAG) step by step: first with plain text, then with PDFs, then with a vector store saved on disk.
 
 **RAG in one line:** find the relevant passages in your own documents first, then give them to the model so it answers from them.
 
-```
-document -> chunks -> embeddings -> Chroma vector store
-                                          |
-question -> embedding -> similarity search (top 3 chunks) -> LLM -> answer
+```mermaid
+flowchart LR
+    d[/"Text or PDF"/] --> c[Chunks] --> e[Embeddings] --> v[("Chroma<br/>vector store")]
+    q([Question]) --> qe[Embedding] --> v
+    v -->|"top 3 chunks"| l["gpt-5-nano"]
+    l --> a([Answer])
+    classDef key fill:#F2B84B,stroke:#F2B84B,color:#10182B,font-weight:bold
+    classDef warn stroke:#F2B84B,stroke-width:2px,stroke-dasharray:5 4
+    class v key
 ```
 
 ## Notebooks
