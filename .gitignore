@@ -13,3 +13,6 @@ wheels/
 # Enviorment variable files
 .env
 
+
+# macOS
+.DS_Store

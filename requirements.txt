@@ -8,6 +8,7 @@ asttokens==3.0.2
 attrs==26.1.0
 certifi==2026.6.17
 charset-normalizer==3.4.9
+chromadb==1.5.9
 comm==0.2.3
 debugpy==1.8.21
 decorator==5.3.1
@@ -55,6 +56,7 @@ pydantic==2.13.4
 pydantic-core==2.46.4
 pydantic-settings==2.14.2
 pygments==2.20.0
+pypdf==6.14.2
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.2
 pyyaml==6.0.3
